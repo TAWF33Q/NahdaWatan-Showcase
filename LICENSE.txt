@@ -1,0 +1,17 @@
+منصة نهضة وطن — وسيط موثوق للفرص والعمل
+Nahda Watan — A Trusted Job-Matching Platform
+
+جميع الحقوق محفوظة لـ DesignStore © 2026
+© 2026 DesignStore. All rights reserved.
+
+هذا المستودع صفحة عرض فقط، ولا يحتوي على الشيفرة المصدرية للمنصة.
+اسم «نهضة وطن» وشعارها ملك لأصحابهما.
+لا يجوز نسخ الصور أو المحتوى أو إعادة نشره أو استخدامه تجاريًا دون إذن كتابي من DesignStore.
+
+This repository is a showcase only and does not contain the platform's source code.
+The "Nahda Watan" name and logo belong to their owners.
+The screenshots and text may not be copied, redistributed or used commercially
+without written permission from DesignStore.
+
+تصميم وتنفيذ DesignStore · من الفكرة إلى التطبيق
+Designed & developed by DesignStore · From idea to app
